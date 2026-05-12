@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+codon_discovery_executed.ipynb
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Distribution / build
+build/
+dist/
+*.egg-info/
+
+# Local data overflow (we keep ccrescentus.fa and ecoli_k12.fa in data/)
+data/*.tmp
+*.log
